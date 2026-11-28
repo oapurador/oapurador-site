@@ -1,4 +1,5 @@
 const DATA_DIR = 'data/';
+const versaoDados = Date.now();
 const rankingId = new URLSearchParams(window.location.search).get('ranking');
 let rankingDir = '';
 const state = {
@@ -38,19 +39,19 @@ async function carregar() {
   try {
     let id = rankingId;
     if (!id) {
-      const eventResponse = await fetch(`${DATA_DIR}evento.json`);
+      const eventResponse = await fetch(`${DATA_DIR}evento.json?v=${versaoDados}`, { cache: 'no-store' });
       if (!eventResponse.ok) throw new Error('O manifesto do evento não foi encontrado.');
       const eventData = await eventResponse.json();
       id = eventData.evento.ranking_id;
     }
     rankingDir = `${DATA_DIR}rankings/${encodeURIComponent(id)}/`;
-    const manifestResponse = await fetch(`${rankingDir}manifest.json`);
+    const manifestResponse = await fetch(`${rankingDir}manifest.json?v=${versaoDados}`, { cache: 'no-store' });
     if (!manifestResponse.ok) throw new Error('Os arquivos de dados do ranking não foram encontrados.');
     state.manifest = await manifestResponse.json();
     const arquivoInscricoes = state.manifest.inscricoes_futuras?.arquivo || 'etapas/3/inscricoes.csv';
     const [csvResponse, futureCsv] = await Promise.all([
-      fetch(`${rankingDir}ranking.csv`),
-      fetch(`${DATA_DIR}${arquivoInscricoes}`).catch(() => null),
+      fetch(`${rankingDir}ranking.csv?v=${versaoDados}`, { cache: 'no-store' }),
+      fetch(`${DATA_DIR}${arquivoInscricoes}?v=${versaoDados}`, { cache: 'no-store' }).catch(() => null),
     ]);
     if (!csvResponse.ok) {
       throw new Error('Os arquivos de dados do ranking não foram encontrados.');
@@ -124,12 +125,16 @@ function analisarCsv(texto) {
 
 function prepararInscricoesFuturas() {
   for (const inscricao of state.futureRows) {
+    const fonteId = fonteIdDaInscricao(inscricao);
+    const fonte = state.manifest.fontes.find((item) => Number(item.id) === fonteId);
+    // A lista pode incluir inscrições de uma etapa que já começou. Uma fonte
+    // apurada deixa de ser futura e não deve gerar X nem atletas projetados.
+    if (!fonte || fonte.apurada) continue;
     const chave = chaveParticipante(inscricao.categoria_id, inscricao.atleta_id);
     if (!state.futureByKey.has(chave)) {
       state.futureByKey.set(chave, { dados: inscricao, fontes: new Set() });
     }
-    const fonteId = fonteIdDaInscricao(inscricao);
-    if (fonteId !== null) state.futureByKey.get(chave).fontes.add(fonteId);
+    state.futureByKey.get(chave).fontes.add(fonteId);
   }
 }
 
@@ -298,7 +303,9 @@ function prepararItem(linha, fontesVisiveis) {
     pontosPorFonte: new Map(fontesVisiveis.map((fonte) => [Number(fonte.id), {
       pontos: numero(linha[`fonte_${fonte.id}_pontuacao`]),
       media: linha[`fonte_${fonte.id}_media`] === 'true',
-      inscritoFuturo: futuras.has(Number(fonte.id)),
+      // A inscrição futura só marca X enquanto a fonte ainda não foi apurada.
+      // Quando a fonte passa a apurada, a contribuição do ranking deve prevalecer.
+      inscritoFuturo: !fonte.apurada && futuras.has(Number(fonte.id)),
     }])),
   };
 }
