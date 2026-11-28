@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-11-27T17:13:04.441Z",
+  "gerado_em": "2026-11-28T21:39:38.209Z",
   "ranking": {
     "id": 6,
     "nome": "Ranking CMOrSM 2026",
@@ -8,9 +8,9 @@
     "qtd_fontes": 6
   },
   "parcial": true,
-  "fontes_apuradas": 4,
+  "fontes_apuradas": 5,
   "fontes_esperadas": 6,
-  "total_itens": 108,
+  "total_itens": 124,
   "tem_descarte": true,
   "tem_extra": false,
   "configuracao_apresentacao": {
@@ -56,7 +56,7 @@
       "prova_id": 23,
       "ordem": 5,
       "nome": "Prova 5",
-      "apurada": false
+      "apurada": true
     },
     {
       "id": 17,
@@ -274,13 +274,8 @@
     }
   ],
   "inscricoes_futuras": {
-    "arquivo": "inscricoes_futuras.csv",
+    "arquivo": "etapas/3/inscricoes.csv",
     "provas": [
-      {
-        "fonte_id": 16,
-        "prova_id": 23,
-        "nome": "Prova 5"
-      },
       {
         "fonte_id": 17,
         "prova_id": 24,
