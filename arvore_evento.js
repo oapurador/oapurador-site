@@ -27,17 +27,17 @@ async function carregarArvoreEvento() {
       const filhosEtapa = document.createElement('ul');
       let destinoEtapa = null;
       const arquivoInscricoes = etapa.inscricoes?.arquivo || `etapas/${etapa.numero}/inscricoes.csv`;
-      if (await existe(`data/${arquivoInscricoes}`)) {
-        destinoEtapa = {
-          texto: `Inscritos · ${etapa.nome}`,
-          href: `inscricoes.html?etapa=${etapa.numero}`,
-          ativa: `inscricoes:${etapa.numero}`,
-        };
-      } else if (etapa.ranking_id && await existe(`data/rankings/${etapa.ranking_id}/manifest.json`)) {
+      if (etapa.ranking_id && await existe(`data/rankings/${etapa.ranking_id}/manifest.json`)) {
         destinoEtapa = {
           texto: `Ranking · ${etapa.nome}`,
           href: `ranking.html?ranking=${etapa.ranking_id}`,
           ativa: `ranking:${etapa.ranking_id}`,
+        };
+      } else if (await existe(`data/${arquivoInscricoes}`)) {
+        destinoEtapa = {
+          texto: `Inscritos · ${etapa.nome}`,
+          href: `inscricoes.html?etapa=${etapa.numero}`,
+          ativa: `inscricoes:${etapa.numero}`,
         };
       }
       itemEtapa.append(destinoEtapa

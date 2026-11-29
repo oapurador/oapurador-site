@@ -26,17 +26,17 @@ async function montarEtapa(etapa) {
   const acoes = document.createElement('div');
   acoes.className = 'stage-actions';
   const arquivoInscricoes = etapa.inscricoes?.arquivo || `etapas/${etapa.numero}/inscricoes.csv`;
-  if (await recursoExiste(`data/${arquivoInscricoes}`)) {
-    const link = document.createElement('a');
-    link.className = 'text-link';
-    link.href = `inscricoes.html?etapa=${encodeURIComponent(etapa.numero)}`;
-    link.textContent = `Inscritos · ${etapa.nome}`;
-    acoes.append(link);
-  } else if (etapa.ranking_id && await recursoExiste(`data/rankings/${encodeURIComponent(etapa.ranking_id)}/manifest.json`)) {
+  if (etapa.ranking_id && await recursoExiste(`data/rankings/${encodeURIComponent(etapa.ranking_id)}/manifest.json`)) {
     const link = document.createElement('a');
     link.className = 'text-link';
     link.href = `ranking.html?ranking=${encodeURIComponent(etapa.ranking_id)}`;
     link.textContent = 'Ranking da etapa';
+    acoes.append(link);
+  } else if (await recursoExiste(`data/${arquivoInscricoes}`)) {
+    const link = document.createElement('a');
+    link.className = 'text-link';
+    link.href = `inscricoes.html?etapa=${encodeURIComponent(etapa.numero)}`;
+    link.textContent = `Inscritos · ${etapa.nome}`;
     acoes.append(link);
   }
   if (acoes.childElementCount) topo.append(acoes);

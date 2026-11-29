@@ -288,6 +288,9 @@ function prepararItem(linha, fontesVisiveis) {
     ? primeiroNumero(configExtra, ['pontos', 'valor', 'bonus']) ?? 0
     : 0;
   const total = arredondar(parcial - (meta.tem_descarte ? descarte : 0) + pontosExtra);
+  const parcialCsv = numero(linha.pontuacao_parcial);
+  const descarteCsv = numero(linha.descarte);
+  const extraCsv = numero(linha.extra);
   const chave = chaveParticipante(linha.categoria_id, linha.atleta_id);
   const futuras = state.futureByKey.get(chave)?.fontes ?? new Set();
   return {
@@ -296,9 +299,9 @@ function prepararItem(linha, fontesVisiveis) {
     posicao: meta.parcial ? null : inteiro(linha.posicao),
     empate: meta.parcial ? false : linha.empatados === 'true',
     participacoes,
-    parcial,
-    descarte: meta.tem_descarte ? descarte : null,
-    extra: extraAtivo ? pontosExtra : null,
+    parcial: meta.parcial ? parcial : parcialCsv ?? parcial,
+    descarte: meta.tem_descarte ? (meta.parcial ? descarte : descarteCsv ?? 0) : null,
+    extra: meta.tem_extra ? (meta.parcial ? (extraAtivo ? pontosExtra : 0) : extraCsv ?? 0) : null,
     total: meta.parcial ? total : numero(linha.pontuacao_final) ?? 0,
     pontosPorFonte: new Map(fontesVisiveis.map((fonte) => [Number(fonte.id), {
       pontos: numero(linha[`fonte_${fonte.id}_pontuacao`]),
