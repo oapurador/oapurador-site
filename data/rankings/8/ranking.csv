@@ -1,0 +1,86 @@
+categoria_id,categoria,categoria_ordem,atleta_id,atleta,pais_sigla,entidade_tipo,entidade_sigla,entidade,posicao,empatados,fontes_participadas,pontuacao_parcial,descarte,extra,pontuacao_final,fonte_20_pontuacao,fonte_20_media,fonte_21_pontuacao,fonte_21_media
+62,D21E,1,324,Juliane Valéria de Carvalho Mendonça,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+62,D21E,1,127,Elaine Dalmares Lenz,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+62,D21E,1,492,Nelci de Souza,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,68.00,,,68.00,33.00,false,35.00,false
+62,D21E,1,250,Letícia Forgiarini Tonetto,BR,Clube,COSM,Clube de Orientação de Santa Maria,4,false,1,35.00,,,35.00,35.00,false,,false
+120,H21E,2,300,Cleber Baratto Vidal,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+120,H21E,2,829,Larri Gabriel Hermes Lemes,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+120,H21E,2,263,Matheus Moreira da Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,70.00,,,70.00,35.00,false,35.00,false
+79,D60A,3,294,Alceni Melo Garcia,BR,Clube,COSC,Clube de Orientação de Santa Cruz,1,false,1,40.00,,,40.00,40.00,false,,false
+137,H60A,4,308,Fernando Ferreira Elesbão,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,77.00,,,77.00,40.00,false,37.00,false
+137,H60A,4,341,Paulo Calisto Becker,BR,Clube,COrESC,Clube de Orientação do Extremo Sul Catarinense,2,false,2,75.00,,,75.00,35.00,false,40.00,false
+137,H60A,4,70,Elvandir de Vargas,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,37.00,,,37.00,37.00,false,,false
+134,H55A,5,67,Valmor Niedermayer,BR,Clube,COSC,Clube de Orientação de Santa Cruz,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+134,H55A,5,342,Paulo Moacir Castro Dorneles,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+73,D50A,6,96,Vanessa Tassinari Ragazzon,BR,Clube,ROTA 405,Clube de Orientação Rota 405,1,false,1,40.00,,,40.00,40.00,false,,false
+131,H50A,7,831,Vitor Ribeiro Dias,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+131,H50A,7,867,Gilson Schropfer,BR,Clube,CASUSA,Casa dos Subtenentes e Sargentos de Santo Ângelo,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+131,H50A,7,458,Everton Santos da Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,70.00,,,70.00,35.00,false,35.00,false
+131,H50A,7,898,José Carlos Pascotini,BR,Clube,COSM,Clube de Orientação de Santa Maria,4,false,2,33.00,,,33.00,33.00,false,,false
+128,H45A,8,140,Marco Antônio Pedroso da Rosa,BR,Clube,BAVECO,Barriga Verde Clube de Orientação,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+128,H45A,8,853,Fábio Fernandes Martins,BR,Clube,Indiv,Individual,2,false,2,37.00,,,37.00,37.00,false,,false
+128,H45A,8,95,Giuliano Ragazzon,BR,Clube,ROTA 405,Clube de Orientação Rota 405,3,false,1,35.00,,,35.00,35.00,false,,false
+67,D40A,9,328,Luceli Nascimento de Brito,BR,Clube,ROTA 405,Clube de Orientação Rota 405,1,false,2,40.00,,,40.00,40.00,false,,false
+125,H40A,10,345,Rafael Grenzel,BR,Clube,COS,Clube de Orientação de Santiago,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+122,H35A,11,834,Vanderlei José Bortoli,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,77.00,,,77.00,40.00,false,37.00,false
+122,H35A,11,50,Leon Munhoz da Rosa,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,72.00,,,72.00,37.00,false,35.00,false
+122,H35A,11,404,Vinicius Matté,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,1,40.00,,,40.00,,false,40.00,false
+118,H21A,13,835,Tailan Oliveira Rosa,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,72.00,,,72.00,32.00,false,40.00,false
+118,H21A,13,838,Javã Rodrigues de Sousa,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,72.00,,,72.00,35.00,false,37.00,false
+118,H21A,13,550,Rafael Jacques Bossi,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,69.00,,,69.00,37.00,false,32.00,false
+118,H21A,13,389,Arthur Coimbra de Souza Braga,BR,Clube,COSM,Clube de Orientação de Santa Maria,4,false,2,69.00,,,69.00,40.00,false,29.00,false
+118,H21A,13,872,Gabriel Vargas Bastos,BR,Clube,COESA,Clube de Orientação da Escola de Sargentos das Armas,5,false,2,65.00,,,65.00,30.00,false,35.00,false
+118,H21A,13,553,Rafael Gomes de Oliveira,BR,Clube,COSM,Clube de Orientação de Santa Maria,6,false,2,64.00,,,64.00,33.00,false,31.00,false
+118,H21A,13,841,Maurício Pivotto Viera,BR,Clube,COSM,Clube de Orientação de Santa Maria,7,false,2,62.00,,,62.00,29.00,false,33.00,false
+118,H21A,13,478,Bruno Oliveira Rizzatti,BR,Clube,COSM,Clube de Orientação de Santa Maria,8,false,2,58.00,,,58.00,28.00,false,30.00,false
+118,H21A,13,839,Luis Carlos Chagas,BR,Clube,COSM,Clube de Orientação de Santa Maria,9,false,2,31.00,,,31.00,31.00,false,,false
+57,D20A,14,281,Ana Clara Garske Lopes,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+115,H20A,15,430,Erick Dias Knorst,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+51,D16A,16,440,Ludimila Carvalho Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,77.00,,,77.00,37.00,false,40.00,false
+51,D16A,16,845,Manuela Cardoso da Rosa,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,75.00,,,75.00,40.00,false,35.00,false
+51,D16A,16,371,Bianca Trindade Chagas,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,72.00,,,72.00,35.00,false,37.00,false
+109,H16A,17,848,Lorenzo Manfio Engelmann,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,1,40.00,,,40.00,40.00,false,,false
+109,H16A,17,846,Luidgi Rafael Polga Bordin,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,1,37.00,,,37.00,37.00,false,,false
+109,H16A,17,410,Marcelo da Rosa Libardi,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,35.00,,,35.00,35.00,false,,false
+106,H14A,18,407,Kevyn Ryan Borba Squarcieri,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+106,H14A,18,327,Lucas Chitolina Bortoli,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+106,H14A,18,879,Felipe Daniel Buriol,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,68.00,,,68.00,35.00,false,33.00,false
+106,H14A,18,849,Antônio Daniel Krüger,BR,Clube,COSM,Clube de Orientação de Santa Maria,4,false,2,68.00,,,68.00,33.00,false,35.00,false
+135,H55B,19,871,Darci Dornelles Lopes,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+132,H50B,20,852,Alexsandro Tauchen de Toledo,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,1,40.00,,,40.00,,false,40.00,false
+129,H45B,21,881,Ramiro dos Santos Bohrer,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+129,H45B,21,497,Elvio Dias da Rosa,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+126,H40B,22,854,Carlos Marcel Cunha,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+126,H40B,22,878,Luigi Schacker,BR,Clube,Indiv,Individual,2,false,1,37.00,,,37.00,37.00,false,,false
+123,H35B,23,875,Milton Oliveira Vieira,BR,Clube,COS,Clube de Orientação de Santiago,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+61,D21B,24,876,Bianca Schmitt Basso,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,40.00,,,40.00,,false,40.00,false
+119,H21B,25,855,Luciano Silva de Bastos,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+119,H21B,25,856,Vitor Juliane Moreira Assunção,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+119,H21B,25,857,Jardel da Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,1,35.00,,,35.00,,false,35.00,false
+58,D20B,26,436,Helena Ilha dos Santos,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+52,D16B,27,408,Manuela Bicca Luccas,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+110,H16B,28,858,Guilherme Etcheverria Monteiro,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+49,D14B,29,450,Gabriele Carvalho Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,40.00,,,40.00,,false,40.00,false
+107,H14B,30,882,Gabriel Castagna dos Santos Robaina,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+104,H12B,31,498,Enzo Oliveira da Rosa,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+18,D Sênior N,32,402,Leandra Medeiros Spezzapria,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,1,40.00,,,40.00,40.00,false,,false
+26,H Adulto N,33,507,Artur de Oliveira Peres,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+12,D Juvenil N,34,434,Luiza Borba da Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,74.00,,,74.00,37.00,false,37.00,false
+12,D Juvenil N,34,774,Livia Procópio Rosa,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,40.00,,,40.00,40.00,false,,false
+12,D Juvenil N,34,793,Ane Manuela Rodrigues Trindade,BR,Clube,Hylda Vasconcel,Escola Professora Hylda Vasconcelos,3,false,2,40.00,,,40.00,,false,40.00,false
+34,H Juvenil N,35,406,Matheus Sanches Soares da Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,75.00,,,75.00,40.00,false,35.00,false
+34,H Juvenil N,35,783,Leonardo Barros da Rocha,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,74.00,,,74.00,37.00,false,37.00,false
+34,H Juvenil N,35,515,Alisson Martins dos Santos,BR,Clube,COSM,Clube de Orientação de Santa Maria,3,false,2,73.00,,,73.00,33.00,false,40.00,false
+34,H Juvenil N,35,778,Bernardo Pairé da Rocha Soares,BR,Clube,COSM,Clube de Orientação de Santa Maria,4,false,2,35.00,,,35.00,35.00,false,,false
+34,H Juvenil N,35,777,Luiz Gabriel Graffemberg Pinto,BR,Clube,Hylda Vasconcel,Escola Professora Hylda Vasconcelos,5,false,1,32.00,,,32.00,32.00,false,,false
+6,D Infantil N,36,369,Manuella Domingues Dias,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,77.00,,,77.00,37.00,false,40.00,false
+6,D Infantil N,36,784,Alicia Giovana Graffemberg Pinto,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,75.00,,,75.00,40.00,false,35.00,false
+6,D Infantil N,36,795,Isabelly de Lima,BR,Clube,Hylda Vasconcel,Escola Professora Hylda Vasconcelos,3,false,2,72.00,,,72.00,35.00,false,37.00,false
+28,H Infantil N,37,365,Theo Mendonça Fioravanti,BR,Clube,COSM,Clube de Orientação de Santa Maria,1,false,2,80.00,,,80.00,40.00,false,40.00,false
+28,H Infantil N,37,786,Enio da Silva Fonseca Neto,BR,Clube,COSM,Clube de Orientação de Santa Maria,2,false,2,68.00,,,68.00,35.00,false,33.00,false
+28,H Infantil N,37,825,Murilo Mendonça Vieira dos Santos,BR,Clube,Hylda Vasconcel,Escola Professora Hylda Vasconcelos,3,false,2,68.00,,,68.00,31.00,false,37.00,false
+28,H Infantil N,37,800,João Vitor Rodrigues Alves,BR,Clube,José Paim,Escola José Paim de Oliveira,4,false,2,67.00,,,67.00,37.00,false,30.00,false
+28,H Infantil N,37,398,Lucas Sanches Soares da Silva,BR,Clube,COSM,Clube de Orientação de Santa Maria,5,false,2,65.00,,,65.00,33.00,false,32.00,false
+28,H Infantil N,37,785,Lorenzo Schmitt Rodrigues,BR,Clube,Hylda Vasconcel,Escola Professora Hylda Vasconcelos,6,false,2,65.00,,,65.00,30.00,false,35.00,false
+28,H Infantil N,37,807,Arthur Moreira Mendonça,BR,Clube,Hylda Vasconcel,Escola Professora Hylda Vasconcelos,7,false,2,60.00,,,60.00,29.00,false,31.00,false
+28,H Infantil N,37,874,Mathias Saccol Rizzatti,BR,Clube,COSM,Clube de Orientação de Santa Maria,8,false,1,32.00,,,32.00,32.00,false,,false
