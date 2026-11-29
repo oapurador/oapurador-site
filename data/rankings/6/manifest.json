@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-11-28T21:39:38.209Z",
+  "gerado_em": "2026-11-29T15:24:06.138Z",
   "ranking": {
     "id": 6,
     "nome": "Ranking CMOrSM 2026",
     "evento": "Campeonato Municipal de Orientação de Santa Maria",
     "qtd_fontes": 6
   },
-  "parcial": true,
-  "fontes_apuradas": 5,
+  "parcial": false,
+  "fontes_apuradas": 6,
   "fontes_esperadas": 6,
-  "total_itens": 124,
+  "total_itens": 125,
   "tem_descarte": true,
   "tem_extra": false,
   "configuracao_apresentacao": {
@@ -63,7 +63,7 @@
       "prova_id": 24,
       "ordem": 6,
       "nome": "Prova 6",
-      "apurada": false
+      "apurada": true
     }
   ],
   "categorias": [
@@ -272,15 +272,5 @@
       "nome": "H Infantil N",
       "ordem": 43
     }
-  ],
-  "inscricoes_futuras": {
-    "arquivo": "etapas/3/inscricoes.csv",
-    "provas": [
-      {
-        "fonte_id": 17,
-        "prova_id": 24,
-        "nome": "Prova 6"
-      }
-    ]
-  }
+  ]
 }
