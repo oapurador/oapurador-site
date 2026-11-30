@@ -84,16 +84,20 @@ async function carregar() {
 async function carregarDetalhesCalculo() {
   const criterios = state.manifest.criterios || [];
   if (criterios.length) {
-    elements.criteriaSummary.innerHTML = `<h3>Critérios configurados</h3>${criterios.map((criterio) => {
-      const valores = criterio.configuracao?.valores ?? criterio.configuracao ?? {};
-      const linhas = [];
-      achatarConfiguracao(valores, '', linhas);
-      const detalhe = linhas.length
-        ? `<ul>${linhas.map(([chave, valor]) => `<li><strong>${escapar(chave)}:</strong> ${escapar(valor)}</li>`).join('')}</ul>`
-        : '';
-      const finalidade = criterio.finalidade ? ` · ${escapar(criterio.finalidade)}` : '';
-      return `<article><h4>${escapar(criterio.nome || 'Critério')}${finalidade}</h4>${detalhe}</article>`;
-    }).join('')}`;
+    const grupos = [
+      ['Configuração', 'Configuração'],
+      ['Filtro', 'Filtros'],
+      ['Pontuação', 'Pontuação'],
+      ['Desempate', 'Desempates'],
+    ];
+    elements.criteriaSummary.innerHTML = grupos.map(([finalidade, titulo]) => {
+      const itens = criterios.filter((criterio) => normalizar(criterio.finalidade) === normalizar(finalidade));
+      if (!itens.length) return '';
+      return `<section class="criteria-group"><h3>${titulo}</h3>${itens.map((criterio) => {
+        const resumo = resumirCriterio(criterio);
+        return `<article><h4>${escapar(rotuloCriterio(criterio.nome))}</h4>${resumo ? `<p>${escapar(resumo)}</p>` : ''}</article>`;
+      }).join('')}</section>`;
+    }).join('');
   }
 
   const arquivoLog = state.manifest.calculo?.arquivo;
@@ -112,28 +116,159 @@ async function carregarDetalhesCalculo() {
   elements.rankingMethod.hidden = !criterios.length && elements.calculationLogSection.hidden;
 }
 
-function achatarConfiguracao(valor, caminho, saida) {
+function resumirCriterio(criterio) {
+  if (typeof criterio.resumo === 'string') return criterio.resumo;
+  const configuracao = criterio.configuracao || {};
+  const valores = configuracao.valores ?? configuracao;
+  const nome = normalizar(criterio.nome);
+  const obter = (...chaves) => {
+    for (const chave of chaves) {
+      const valor = valores?.[chave] ?? configuracao?.[chave];
+      if (valor !== null && valor !== undefined && valor !== '') return valor;
+    }
+    return null;
+  };
+  const texto = (valor) => {
+    if (typeof valor === 'boolean') return valor ? 'Sim' : 'Não';
+    return Array.isArray(valor) ? valor.map(texto).join(', ') : String(valor ?? '');
+  };
+  const modo = obter('modo', 'valor', 'classificar_por', 'agrupar_por', 'listar_por');
+  if (nome === 'classificar por') return traduzirOpcao(modo);
+  if (nome === 'agrupar por') return traduzirOpcao(modo);
+  if (nome === 'listar por') return traduzirOpcao(modo);
+  if (nome === 'melhores posicoes') {
+    const limite = obter('considerar_ate_posicao');
+    const descartados = obter('incluir_descartados');
+    return [limite ? `Até ${limite}º lugar` : '', descartados === null ? '' : `resultados descartados ${texto(descartados).toLowerCase()}`].filter(Boolean).join(' · ');
+  }
+  if (nome === 'melhor tempo na prova') {
+    const fonteId = obter('fonte_id', 'ranking_fonte_id');
+    const fonte = state.manifest.fontes.find((item) => String(item.id) === String(fonteId));
+    return fonte?.nome || '';
+  }
+  if (nome === 'descartes') {
+    const quantidade = obter('quantidade');
+    const tipo = obter('tipo');
+    return [quantidade !== null ? `${texto(quantidade)} ${Number(quantidade) === 1 ? 'resultado' : 'resultados'}` : '', traduzirOpcao(tipo)].filter(Boolean).join(' · ');
+  }
+  if (nome === 'pontuacao') {
+    const posicoes = valores?.posicoes;
+    const temCauda = valores?.cauda !== null && valores?.cauda !== undefined;
+    if (Array.isArray(posicoes)) {
+      const lista = posicoes.map((item) => typeof item === 'object'
+        ? item.pontos ?? item.pontuacao ?? item.valor ?? ''
+        : item).filter((item) => item !== '');
+      return `${lista.join(', ')}${temCauda || valores?.decremento !== null && valores?.decremento !== undefined ? '…' : ''}`;
+    }
+    if (posicoes && typeof posicoes === 'object') {
+      const lista = Object.entries(posicoes).sort((a, b) => Number(a[0]) - Number(b[0])).map(([, pontos]) => pontos);
+      return `${lista.join(', ')}${temCauda || valores?.decremento !== null && valores?.decremento !== undefined ? '…' : ''}`;
+    }
+    const modeloCodigo = configuracao.modelo_codigo;
+    const modelo = state.manifest.referencias?.modelos_pontuacao?.find((item) => item.codigo === modeloCodigo);
+    return modelo?.nome || '';
+  }
+  if (nome === 'media de pontos') {
+    return [traduzirOpcao(obter('formula')), obter('casas_decimais') !== null ? `${texto(obter('casas_decimais'))} casas decimais` : '', obter('arredondamento') !== null ? `arredondamento: ${traduzirOpcao(obter('arredondamento'))}` : ''].filter(Boolean).join(' · ');
+  }
+  if (nome === 'pontuacao extra') {
+    const pontos = obter('pontos', 'valor', 'bonus');
+    const participacoes = obter('quantidade_participacoes', 'qtd_participacoes', 'quantidade');
+    const media = obter('incluir_medias', 'medias_contam');
+    return [pontos !== null ? `${texto(pontos)} pontos` : '', participacoes !== null ? `a partir de ${texto(participacoes)} participações` : '', media !== null ? `médias contam ${texto(media).toLowerCase()}` : ''].filter(Boolean).join(' · ');
+  }
+  if (normalizar(criterio.finalidade) === 'filtro') {
+    const partes = [];
+    achatarConfiguracaoAmigavel(valores, '', partes, true);
+    return partes.join(' · ') || 'Seleção definida';
+  }
+
+  const partes = [];
+  achatarConfiguracaoAmigavel(valores, '', partes, false);
+  return partes.join(' · ');
+}
+
+function achatarConfiguracaoAmigavel(valor, chave, saida, ignorarCodigosNumericos = false) {
   if (valor === null || valor === undefined || valor === '') return;
+  if (valor && typeof valor === 'object' && !Array.isArray(valor) && valor.tipo_grupo_id !== undefined) {
+    const grupo = state.manifest.referencias?.tipos_grupo?.find((item) => String(item.id) === String(valor.tipo_grupo_id));
+    const nomeGrupo = grupo?.nome;
+    const pontuacao = valor.pontuacao || {};
+    const modo = normalizar(pontuacao.modo);
+    let regra = '';
+    if (modo === 'fixa' && pontuacao.pontos !== undefined) regra = `pontuação fixa de ${pontuacao.pontos} pontos`;
+    else if (modo === 'modelo') {
+      const modelo = state.manifest.referencias?.modelos_pontuacao?.find((item) => item.codigo === pontuacao.modelo_codigo);
+      regra = modelo?.nome ? `modelo ${modelo.nome}` : 'modelo de pontuação definido';
+    } else if (pontuacao.multiplicador !== undefined && Number(pontuacao.multiplicador) !== 1) {
+      regra = `fator ${pontuacao.multiplicador}`;
+    }
+    const participa = valor.participa === false ? 'não participa' : 'participa';
+    saida.push([nomeGrupo, participa, regra].filter(Boolean).join(': '));
+    return;
+  }
+  const chaveNormalizada = normalizar(chave);
+  if (['versao', 'modelo_codigo', 'criterio_id', 'ranking_fonte_id', 'categoria_id', 'clube_id', 'federacao_id', 'confederacao_id'].includes(chaveNormalizada)) return;
+  if (chaveNormalizada.endsWith('_id')) {
+    if (chaveNormalizada === 'tipo_grupo_id') {
+      const nomeGrupo = state.manifest.referencias?.tipos_grupo?.find((item) => String(item.id) === String(valor))?.nome;
+      if (nomeGrupo) saida.push(nomeGrupo);
+    }
+    return;
+  }
   if (Array.isArray(valor)) {
     if (valor.every((item) => item === null || ['string', 'number', 'boolean'].includes(typeof item))) {
-      saida.push([rotuloConfiguracao(caminho), valor.join(', ')]);
+      if (ignorarCodigosNumericos && valor.every((item) => typeof item === 'number' || /^\d+$/.test(String(item)))) return;
+      saida.push(`${rotuloConfiguracao(chave)}: ${valor.map((item) => typeof item === 'boolean' ? (item ? 'sim' : 'não') : traduzirOpcao(item)).join(', ')}`);
     } else {
-      valor.forEach((item, indice) => achatarConfiguracao(item, `${caminho} ${indice + 1}`, saida));
+      valor.forEach((item) => achatarConfiguracaoAmigavel(item, chave, saida, ignorarCodigosNumericos));
     }
     return;
   }
   if (typeof valor === 'object') {
-    for (const [chave, item] of Object.entries(valor)) {
-      achatarConfiguracao(item, caminho ? `${caminho} · ${rotuloConfiguracao(chave)}` : rotuloConfiguracao(chave), saida);
-    }
+    for (const [filho, item] of Object.entries(valor)) achatarConfiguracaoAmigavel(item, filho, saida, ignorarCodigosNumericos);
     return;
   }
-  const rotulo = rotuloConfiguracao(caminho);
-  saida.push([rotulo, typeof valor === 'boolean' ? (valor ? 'Sim' : 'Não') : String(valor)]);
+  saida.push(`${rotuloConfiguracao(chave)}: ${typeof valor === 'boolean' ? (valor ? 'sim' : 'não') : traduzirOpcao(valor)}`);
 }
 
 function rotuloConfiguracao(valor) {
-  return String(valor || '').replace(/[_-]+/g, ' ').replace(/([a-zá-ú])([A-Z])/g, '$1 $2');
+  const rotulos = {
+    classificar_por: 'Classificação', agrupar_por: 'Agrupamento', listar_por: 'Listagem',
+    considerar_ate_posicao: 'Considerar até', incluir_descartados: 'Considerar resultados descartados',
+    quantidade: 'Quantidade', tipo: 'Tipo de descarte', formula: 'Cálculo', casas_decimais: 'Casas decimais',
+    arredondamento: 'Arredondamento', pontos: 'Pontos', multiplicador: 'Fator', participa: 'Participa',
+    considerar_milissegundos: 'Considerar milissegundos', considerar: 'Considerar milissegundos',
+  };
+  const chave = normalizar(valor).replace(/\s+/g, '_');
+  return rotulos[chave] || String(valor || '').replace(/[_-]+/g, ' ').replace(/([a-zá-ú])([A-Z])/g, '$1 $2');
+}
+
+function rotuloCriterio(nome) {
+  const rotulos = {
+    'grupos e fatores': 'Grupos e fatores', 'melhores posicoes': 'Melhores posições',
+    'melhor tempo na prova': 'Melhor tempo na prova', 'soma dos tempos': 'Soma dos tempos',
+    'quantidade de provas': 'Quantidade de competições', 'media de pontos': 'Média de pontos',
+    'pontuacao extra': 'Pontuação extra', 'classificar por': 'Classificar por',
+    'agrupar por': 'Agrupar por', 'listar por': 'Listar por',
+  };
+  return rotulos[normalizar(nome)] || String(nome || 'Critério');
+}
+
+function traduzirOpcao(valor) {
+  const rotulos = {
+    pontos: 'Pontos', tempo: 'Tempo', horario: 'Horário de chegada', horario_de_chegada: 'Horário de chegada',
+    categorias: 'Categorias', categoria: 'Categorias', atleta: 'Atleta', atletas: 'Atleta', entidade: 'Entidade',
+    menores: 'Menores', maiores: 'Maiores', 'maior e menor': 'Maiores e menores',
+    media_aritmetica: 'Média aritmética', regulamento: 'Conforme o regulamento', arredondar: 'Arredondamento padrão',
+    para_cima: 'Arredondamento para cima', para_baixo: 'Arredondamento para baixo',
+    pontuacao: 'Pontos', manter_todas: 'Manter em todas as categorias',
+    manter_ultima: 'Manter a categoria da última competição', ultima_prova: 'Categoria da última competição',
+    manter_categoria_anterior: 'Manter a categoria escolhida', herdar: 'Seguir a pontuação do ranking',
+    fixa: 'Pontuação fixa', modelo: 'Modelo próprio', sim: 'Sim', nao: 'Não',
+  };
+  const chave = normalizar(valor).replace(/\s+/g, '_');
+  return rotulos[chave] || String(valor ?? '').replace(/[_-]+/g, ' ');
 }
 
 function objetosCsv(texto) {
