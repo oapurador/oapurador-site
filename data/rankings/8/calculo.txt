@@ -1,0 +1,190 @@
+RELATÓRIO DE PROCESSAMENTO DO RANKING
+Ranking: 3ª Etapa CMOrSM
+Gerado em: 29/11/2026 14:50:35
+========================================================================
+
+EMPATE 1
+Categoria: H21A
+Pontuação final empatada: 72
+Posição antes dos critérios: 1
+Participantes: Tailan Oliveira Rosa, Javã Rodrigues de Sousa
+
+Critério 5: Quantidade de Provas
+Configuração: Preferência: maior; médias: não contam; descartadas: não contam
+Grupo analisado: Tailan Oliveira Rosa, Javã Rodrigues de Sousa
+Valores comparados:
+  - Tailan Oliveira Rosa: 2 provas
+  - Javã Rodrigues de Sousa: 2 provas
+Resultado deste critério:
+  - Tailan Oliveira Rosa, Javã Rodrigues de Sousa
+Situação: O critério manteve o empate.
+
+Critério 6: Soma dos Tempos
+Configuração: Preferência: menor; milissegundos: ignorados; descartadas: excluídas
+Grupo analisado: Tailan Oliveira Rosa, Javã Rodrigues de Sousa
+Valores comparados:
+  - Tailan Oliveira Rosa: 01:35:01.000
+  - Javã Rodrigues de Sousa: 01:39:42.000
+Resultado deste critério:
+  - Tailan Oliveira Rosa
+  - Javã Rodrigues de Sousa
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  1º lugar: Tailan Oliveira Rosa
+  2º lugar: Javã Rodrigues de Sousa
+
+EMPATE 2
+Categoria: H21A
+Pontuação final empatada: 69
+Posição antes dos critérios: 3
+Participantes: Arthur Coimbra de Souza Braga, Rafael Jacques Bossi
+
+Critério 5: Quantidade de Provas
+Configuração: Preferência: maior; médias: não contam; descartadas: não contam
+Grupo analisado: Arthur Coimbra de Souza Braga, Rafael Jacques Bossi
+Valores comparados:
+  - Arthur Coimbra de Souza Braga: 2 provas
+  - Rafael Jacques Bossi: 2 provas
+Resultado deste critério:
+  - Arthur Coimbra de Souza Braga, Rafael Jacques Bossi
+Situação: O critério manteve o empate.
+
+Critério 6: Soma dos Tempos
+Configuração: Preferência: menor; milissegundos: ignorados; descartadas: excluídas
+Grupo analisado: Arthur Coimbra de Souza Braga, Rafael Jacques Bossi
+Valores comparados:
+  - Rafael Jacques Bossi: 01:41:54.000
+  - Arthur Coimbra de Souza Braga: 01:48:36.000
+Resultado deste critério:
+  - Rafael Jacques Bossi
+  - Arthur Coimbra de Souza Braga
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  3º lugar: Rafael Jacques Bossi
+  4º lugar: Arthur Coimbra de Souza Braga
+
+EMPATE 3
+Categoria: H14A
+Pontuação final empatada: 68
+Posição antes dos critérios: 3
+Participantes: Antônio Daniel Krüger, Felipe Daniel Buriol
+
+Critério 5: Quantidade de Provas
+Configuração: Preferência: maior; médias: não contam; descartadas: não contam
+Grupo analisado: Antônio Daniel Krüger, Felipe Daniel Buriol
+Valores comparados:
+  - Antônio Daniel Krüger: 2 provas
+  - Felipe Daniel Buriol: 2 provas
+Resultado deste critério:
+  - Antônio Daniel Krüger, Felipe Daniel Buriol
+Situação: O critério manteve o empate.
+
+Critério 6: Soma dos Tempos
+Configuração: Preferência: menor; milissegundos: ignorados; descartadas: excluídas
+Grupo analisado: Antônio Daniel Krüger, Felipe Daniel Buriol
+Valores comparados:
+  - Felipe Daniel Buriol: 01:17:29.000
+  - Antônio Daniel Krüger: 01:29:17.000
+Resultado deste critério:
+  - Felipe Daniel Buriol
+  - Antônio Daniel Krüger
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  3º lugar: Felipe Daniel Buriol
+  4º lugar: Antônio Daniel Krüger
+
+EMPATE 4
+Categoria: H Infantil N
+Pontuação final empatada: 68
+Posição antes dos critérios: 2
+Participantes: Enio da Silva Fonseca Neto, Murilo Mendonça Vieira dos Santos
+
+Critério 5: Quantidade de Provas
+Configuração: Preferência: maior; médias: não contam; descartadas: não contam
+Grupo analisado: Enio da Silva Fonseca Neto, Murilo Mendonça Vieira dos Santos
+Valores comparados:
+  - Enio da Silva Fonseca Neto: 2 provas
+  - Murilo Mendonça Vieira dos Santos: 2 provas
+Resultado deste critério:
+  - Enio da Silva Fonseca Neto, Murilo Mendonça Vieira dos Santos
+Situação: O critério manteve o empate.
+
+Critério 6: Soma dos Tempos
+Configuração: Preferência: menor; milissegundos: ignorados; descartadas: excluídas
+Grupo analisado: Enio da Silva Fonseca Neto, Murilo Mendonça Vieira dos Santos
+Valores comparados:
+  - Enio da Silva Fonseca Neto: 00:45:32.000
+  - Murilo Mendonça Vieira dos Santos: 00:48:33.000
+Resultado deste critério:
+  - Enio da Silva Fonseca Neto
+  - Murilo Mendonça Vieira dos Santos
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  2º lugar: Enio da Silva Fonseca Neto
+  3º lugar: Murilo Mendonça Vieira dos Santos
+
+EMPATE 5
+Categoria: H Infantil N
+Pontuação final empatada: 65
+Posição antes dos critérios: 5
+Participantes: Lucas Sanches Soares da Silva, Lorenzo Schmitt Rodrigues
+
+Critério 5: Quantidade de Provas
+Configuração: Preferência: maior; médias: não contam; descartadas: não contam
+Grupo analisado: Lucas Sanches Soares da Silva, Lorenzo Schmitt Rodrigues
+Valores comparados:
+  - Lucas Sanches Soares da Silva: 2 provas
+  - Lorenzo Schmitt Rodrigues: 2 provas
+Resultado deste critério:
+  - Lucas Sanches Soares da Silva, Lorenzo Schmitt Rodrigues
+Situação: O critério manteve o empate.
+
+Critério 6: Soma dos Tempos
+Configuração: Preferência: menor; milissegundos: ignorados; descartadas: excluídas
+Grupo analisado: Lucas Sanches Soares da Silva, Lorenzo Schmitt Rodrigues
+Valores comparados:
+  - Lucas Sanches Soares da Silva: 00:48:44.000
+  - Lorenzo Schmitt Rodrigues: 00:53:20.000
+Resultado deste critério:
+  - Lucas Sanches Soares da Silva
+  - Lorenzo Schmitt Rodrigues
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  5º lugar: Lucas Sanches Soares da Silva
+  6º lugar: Lorenzo Schmitt Rodrigues
+
+EMPATE 6
+Categoria: D Juvenil N
+Pontuação final empatada: 40
+Posição antes dos critérios: 2
+Participantes: Livia Procópio Rosa, Ane Manuela Rodrigues Trindade
+
+Critério 5: Quantidade de Provas
+Configuração: Preferência: maior; médias: não contam; descartadas: não contam
+Grupo analisado: Livia Procópio Rosa, Ane Manuela Rodrigues Trindade
+Valores comparados:
+  - Livia Procópio Rosa: 2 provas
+  - Ane Manuela Rodrigues Trindade: 2 provas
+Resultado deste critério:
+  - Livia Procópio Rosa, Ane Manuela Rodrigues Trindade
+Situação: O critério manteve o empate.
+
+Critério 6: Soma dos Tempos
+Configuração: Preferência: menor; milissegundos: ignorados; descartadas: excluídas
+Grupo analisado: Livia Procópio Rosa, Ane Manuela Rodrigues Trindade
+Valores comparados:
+  - Livia Procópio Rosa: 00:27:31.000
+  - Ane Manuela Rodrigues Trindade: 00:45:55.000
+Resultado deste critério:
+  - Livia Procópio Rosa
+  - Ane Manuela Rodrigues Trindade
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  2º lugar: Livia Procópio Rosa
+  3º lugar: Ane Manuela Rodrigues Trindade
