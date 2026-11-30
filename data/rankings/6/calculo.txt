@@ -1,0 +1,107 @@
+RELATÓRIO DE PROCESSAMENTO DO RANKING
+Ranking: Ranking CMOrSM 2026
+Gerado em: 29/11/2026 15:23:26
+========================================================================
+
+CATEGORIAS REMOVIDAS PELO CRITÉRIO DE CATEGORIA ÚNICA
+1. Gabriele Carvalho Silva (ID 450)
+   Categoria removida: D Juvenil N
+   Categoria mantida: D14B
+   Fonte da categoria mantida: Prova 6
+   Fontes desconsideradas: Prova 1, Prova 2
+2. Fábio Fernandes Martins (ID 853)
+   Categoria removida: H45B
+   Categoria mantida: H45A
+   Fonte da categoria mantida: Prova 6
+   Fontes desconsideradas: Prova 1, Prova 2
+
+EMPATE 1
+Categoria: D21E
+Pontuação final empatada: 103
+Posição antes dos critérios: 4
+Participantes: Letícia Forgiarini Tonetto, Nelci de Souza
+
+Critério 7: Melhores Posições
+Configuração: Até a posição 2; resultados descartados: ignorados
+Grupo analisado: Letícia Forgiarini Tonetto, Nelci de Souza
+Valores comparados:
+  - Letícia Forgiarini Tonetto: nenhuma posição
+  - Nelci de Souza: nenhuma posição
+Resultado deste critério:
+  - Letícia Forgiarini Tonetto, Nelci de Souza
+Situação: O critério manteve o empate.
+
+Critério 8: Melhor Tempo na Prova
+Configuração: Fonte: Prova 6; milissegundos: ignorados
+Grupo analisado: Letícia Forgiarini Tonetto, Nelci de Souza
+Valores comparados:
+  - Nelci de Souza: 01:12:26.000
+  - Letícia Forgiarini Tonetto: sem tempo nesta fonte
+Resultado deste critério:
+  - Nelci de Souza
+  - Letícia Forgiarini Tonetto
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  4º lugar: Nelci de Souza
+  5º lugar: Letícia Forgiarini Tonetto
+
+EMPATE 2
+Categoria: H14A
+Pontuação final empatada: 154
+Posição antes dos critérios: 1
+Participantes: Lucas Chitolina Bortoli, Kevyn Ryan Borba Squarcieri
+
+Critério 7: Melhores Posições
+Configuração: Até a posição 2; resultados descartados: ignorados
+Grupo analisado: Lucas Chitolina Bortoli, Kevyn Ryan Borba Squarcieri
+Valores comparados:
+  - Lucas Chitolina Bortoli: 1º lugar: 2, 2º lugar: 2
+  - Kevyn Ryan Borba Squarcieri: 1º lugar: 2, 2º lugar: 2
+Resultado deste critério:
+  - Lucas Chitolina Bortoli, Kevyn Ryan Borba Squarcieri
+Situação: O critério manteve o empate.
+
+Critério 8: Melhor Tempo na Prova
+Configuração: Fonte: Prova 6; milissegundos: ignorados
+Grupo analisado: Lucas Chitolina Bortoli, Kevyn Ryan Borba Squarcieri
+Valores comparados:
+  - Kevyn Ryan Borba Squarcieri: 00:22:20.000
+  - Lucas Chitolina Bortoli: 00:32:01.000
+Resultado deste critério:
+  - Kevyn Ryan Borba Squarcieri
+  - Lucas Chitolina Bortoli
+Situação: O critério separou este subgrupo.
+
+CLASSIFICAÇÃO RESULTANTE:
+  1º lugar: Kevyn Ryan Borba Squarcieri
+  2º lugar: Lucas Chitolina Bortoli
+
+EMPATE 3
+Categoria: H18A
+Pontuação final empatada: 40
+Posição antes dos critérios: 1
+Participantes: Dawison Pacheco de Farias, Ariel dos Santos Correia
+
+Critério 7: Melhores Posições
+Configuração: Até a posição 2; resultados descartados: ignorados
+Grupo analisado: Dawison Pacheco de Farias, Ariel dos Santos Correia
+Valores comparados:
+  - Dawison Pacheco de Farias: 1º lugar: 1
+  - Ariel dos Santos Correia: 1º lugar: 1
+Resultado deste critério:
+  - Dawison Pacheco de Farias, Ariel dos Santos Correia
+Situação: O critério manteve o empate.
+
+Critério 8: Melhor Tempo na Prova
+Configuração: Fonte: Prova 6; milissegundos: ignorados
+Grupo analisado: Dawison Pacheco de Farias, Ariel dos Santos Correia
+Valores comparados:
+  - Dawison Pacheco de Farias: sem tempo nesta fonte
+  - Ariel dos Santos Correia: sem tempo nesta fonte
+Resultado deste critério:
+  - Dawison Pacheco de Farias, Ariel dos Santos Correia
+Situação: O critério manteve o empate.
+
+CLASSIFICAÇÃO RESULTANTE:
+  1º lugar: Dawison Pacheco de Farias, Ariel dos Santos Correia (empate mantido)
