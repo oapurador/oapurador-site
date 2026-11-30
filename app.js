@@ -33,6 +33,10 @@ const elements = {
   empty: document.querySelector('#empty-state'),
   count: document.querySelector('#result-count'),
   averageLegend: document.querySelector('#average-legend'),
+  rankingMethod: document.querySelector('#ranking-method'),
+  criteriaSummary: document.querySelector('#criteria-summary'),
+  calculationLogSection: document.querySelector('#calculation-log-section'),
+  calculationLog: document.querySelector('#calculation-log'),
 };
 
 async function carregar() {
@@ -58,6 +62,7 @@ async function carregar() {
     }
 
     state.rows = objetosCsv(await csvResponse.text());
+    await carregarDetalhesCalculo();
     if (futureCsv?.ok) {
       state.futureRows = objetosCsv(await futureCsv.text());
     }
@@ -74,6 +79,61 @@ async function carregar() {
       : `Não foi possível carregar os dados: ${error.message}`;
     elements.list.innerHTML = `<div class="card loading">${escapar(mensagem)}</div>`;
   }
+}
+
+async function carregarDetalhesCalculo() {
+  const criterios = state.manifest.criterios || [];
+  if (criterios.length) {
+    elements.criteriaSummary.innerHTML = `<h3>Critérios configurados</h3>${criterios.map((criterio) => {
+      const valores = criterio.configuracao?.valores ?? criterio.configuracao ?? {};
+      const linhas = [];
+      achatarConfiguracao(valores, '', linhas);
+      const detalhe = linhas.length
+        ? `<ul>${linhas.map(([chave, valor]) => `<li><strong>${escapar(chave)}:</strong> ${escapar(valor)}</li>`).join('')}</ul>`
+        : '';
+      const finalidade = criterio.finalidade ? ` · ${escapar(criterio.finalidade)}` : '';
+      return `<article><h4>${escapar(criterio.nome || 'Critério')}${finalidade}</h4>${detalhe}</article>`;
+    }).join('')}`;
+  }
+
+  const arquivoLog = state.manifest.calculo?.arquivo;
+  if (arquivoLog) {
+    try {
+      const resposta = await fetch(`${rankingDir}${encodeURIComponent(arquivoLog)}?v=${versaoDados}`, { cache: 'no-store' });
+      if (resposta.ok) {
+        elements.calculationLog.textContent = await resposta.text();
+        elements.calculationLogSection.hidden = false;
+      }
+    } catch (_) {
+      // A página continua exibindo os critérios caso o TXT não esteja disponível.
+    }
+  }
+
+  elements.rankingMethod.hidden = !criterios.length && elements.calculationLogSection.hidden;
+}
+
+function achatarConfiguracao(valor, caminho, saida) {
+  if (valor === null || valor === undefined || valor === '') return;
+  if (Array.isArray(valor)) {
+    if (valor.every((item) => item === null || ['string', 'number', 'boolean'].includes(typeof item))) {
+      saida.push([rotuloConfiguracao(caminho), valor.join(', ')]);
+    } else {
+      valor.forEach((item, indice) => achatarConfiguracao(item, `${caminho} ${indice + 1}`, saida));
+    }
+    return;
+  }
+  if (typeof valor === 'object') {
+    for (const [chave, item] of Object.entries(valor)) {
+      achatarConfiguracao(item, caminho ? `${caminho} · ${rotuloConfiguracao(chave)}` : rotuloConfiguracao(chave), saida);
+    }
+    return;
+  }
+  const rotulo = rotuloConfiguracao(caminho);
+  saida.push([rotulo, typeof valor === 'boolean' ? (valor ? 'Sim' : 'Não') : String(valor)]);
+}
+
+function rotuloConfiguracao(valor) {
+  return String(valor || '').replace(/[_-]+/g, ' ').replace(/([a-zá-ú])([A-Z])/g, '$1 $2');
 }
 
 function objetosCsv(texto) {
