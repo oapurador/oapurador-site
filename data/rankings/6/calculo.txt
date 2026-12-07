@@ -1,6 +1,6 @@
 RELATÓRIO DE PROCESSAMENTO DO RANKING
 Ranking: Ranking CMOrSM 2026
-Gerado em: 29/11/2026 15:23:26
+Gerado em: 07/12/2026 18:57:49
 ========================================================================
 
 CATEGORIAS REMOVIDAS PELO CRITÉRIO DE CATEGORIA ÚNICA
@@ -78,6 +78,35 @@ CLASSIFICAÇÃO RESULTANTE:
   2º lugar: Lucas Chitolina Bortoli
 
 EMPATE 3
+Categoria: H21B
+Pontuação final empatada: 0
+Posição antes dos critérios: 4
+Participantes: Douglas Trindade Pereira, Arthur Henrique Dahlen
+
+Critério 7: Melhores Posições
+Configuração: Até a posição 2; resultados descartados: ignorados
+Grupo analisado: Douglas Trindade Pereira, Arthur Henrique Dahlen
+Valores comparados:
+  - Douglas Trindade Pereira: nenhuma posição
+  - Arthur Henrique Dahlen: nenhuma posição
+Resultado deste critério:
+  - Douglas Trindade Pereira, Arthur Henrique Dahlen
+Situação: O critério manteve o empate.
+
+Critério 8: Melhor Tempo na Prova
+Configuração: Fonte: Prova 6; milissegundos: ignorados
+Grupo analisado: Douglas Trindade Pereira, Arthur Henrique Dahlen
+Valores comparados:
+  - Douglas Trindade Pereira: sem tempo nesta fonte
+  - Arthur Henrique Dahlen: sem tempo nesta fonte
+Resultado deste critério:
+  - Douglas Trindade Pereira, Arthur Henrique Dahlen
+Situação: O critério manteve o empate.
+
+CLASSIFICAÇÃO RESULTANTE:
+  4º lugar: Douglas Trindade Pereira, Arthur Henrique Dahlen (empate mantido)
+
+EMPATE 4
 Categoria: H18A
 Pontuação final empatada: 40
 Posição antes dos critérios: 1
