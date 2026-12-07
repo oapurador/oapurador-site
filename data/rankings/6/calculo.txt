@@ -1,6 +1,6 @@
 RELATÓRIO DE PROCESSAMENTO DO RANKING
 Ranking: Ranking CMOrSM 2026
-Gerado em: 07/12/2026 18:57:49
+Gerado em: 07/12/2026 19:24:49
 ========================================================================
 
 CATEGORIAS REMOVIDAS PELO CRITÉRIO DE CATEGORIA ÚNICA
